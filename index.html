@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" 
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" 
+    crossorigin="anonymous"></script>
+
+
+    <style type="text/css">
+        #container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        form{
+            border : 5px solid black;
+            padding: 50px;
+            background-color: whitesmoke;
+            border-radius: 20px;
+        }
+        .tombol-login{
+            margin-top: 25px;
+            width: 100%;
+        }
+        img{
+            width: 50px;
+        }
+        </style>
+    </head>
+<body>
+    <div id="container" class="border border-primary"> 
+        <form action="login.php" method="post">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Logo_of_Universitas_Negeri_Semarang.jpg" class="mx-auto d-block" alt="UGM Logo">
+        <p style="text-align:center; font-size: 35px;">LOGIN</p>
+        <label>Username</label>
+        <input name="username" type="text" class="form-control mb-2" placeholder="Username">
+        <label>Password</label>
+        <input name="password" type="password" class="form-control mb-2" placeholder="Password">
+        <input type="checkbox" name="Remember Me" class="form-check-input"> Remember Me
+        <button type="submit" class="btn btn-dark tombol-login">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-person-circle" viewBox="0 0 16 16">
+                <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0z"/>
+                <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8zm8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10.5 8 10.5s4.757.726 5.468 1.87A7 7 0 0 0 8 1z"/>
+            </svg>Login</button>
+    </form>
+    <div></div>
+</body>
+</html>
